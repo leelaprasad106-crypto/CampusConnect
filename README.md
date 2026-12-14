@@ -1,2 +1,2 @@
-index.html# CampusConnect
+# CampusConnect
 College event Management system 
